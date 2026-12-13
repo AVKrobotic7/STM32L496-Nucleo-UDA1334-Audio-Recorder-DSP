@@ -1,5 +1,5 @@
 # STM32L496ZG-P (MB1312A) — Real-Time Audio DSP Workstation, 7-Band Spectrum Analyzer & USB WAV Recorder
-* **Author:** Fujitsu_PC
+* **Author:** **AVKROBOTICS**
 * **Location:** Kyiv, Ukraine
 * **Target Hardware Platform:** STMicroelectronics **NUCLEO-L496ZG-P (MB1312A)** (`STM32L496ZGT6`, ARM Cortex-M4F @ 70 MHz) + **UDA1334A (HW-936)** I2S Stereo DAC + **ILI9486** 480×320 8-Bit Parallel TFT Display
 * **IDE & Toolchain:** STM32CubeIDE / STM32CubeMX (`STM32Cube_FW_L4_V1.18.2`, `arm-none-eabi-gcc`, CMSIS-RTOS v2 / FreeRTOS, FatFS)
