@@ -1,6 +1,9 @@
 # STM32L496ZG-P (MB1312A) — Real-Time Audio DSP Workstation, 7-Band Spectrum Analyzer & USB WAV Recorder
-**Author:** AVKROBOTICS  
-**Location:** Kyiv, Ukraine (2026)  
+* **Author:** Fujitsu_PC
+* **Location:** Kyiv, Ukraine
+* **Target Hardware Platform:** STMicroelectronics **NUCLEO-L496ZG-P (MB1312A)** (`STM32L496ZGT6`, ARM Cortex-M4F @ 70 MHz) + **UDA1334A (HW-936)** I2S Stereo DAC + **ILI9486** 480×320 8-Bit Parallel TFT Display
+* **IDE & Toolchain:** STM32CubeIDE / STM32CubeMX (`STM32Cube_FW_L4_V1.18.2`, `arm-none-eabi-gcc`, CMSIS-RTOS v2 / FreeRTOS, FatFS)
+* **Release Date:** December 12, 2026
 
 A multitasking real-time digital audio processor, voice recorder, and spectrum analyzer built on the **STM32 NUCLEO-L496ZG-P (MB1312A)** board. The firmware samples an analog microphone preamplifier via **ADC1** (`16 kHz`, `12-bit`), applies real-time digital filtering (`HPF`, `LPF`, `50 Hz Notch`), outputs clean stereo audio over **SAI1 (I2S Philips)** to an external **UDA1334A (HW-936)** DAC, renders telemetry on an 8-bit parallel **ILI9486 (480×320)** TFT display, and records standard WAV files onto a **USB Flash Drive (FAT32)** using **RTC** timestamps (`AUD1004.WAV`) and on-demand USB VBUS power switching.
 
