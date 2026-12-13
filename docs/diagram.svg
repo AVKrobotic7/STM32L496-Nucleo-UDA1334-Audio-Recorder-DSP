@@ -1,0 +1,181 @@
+<svg class="light" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2342.37 812.36" width="2342.37" height="812.36" id="meea1ad__root" data-diagram-type="flowchart">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-edge-label .m-pill-bg,.mercat .m-edge-label .m-shape{fill:var(--m-pill-bg);stroke:var(--m-pill-border);stroke-width:1px}.mercat .m-edge-label .m-label{fill:var(--m-text-sec)}.mercat .m-group .m-shape{fill:var(--m-group-fill);stroke:var(--m-group-stroke);stroke-width:1px}.mercat .m-group .m-frame{fill:none;stroke:var(--m-group-stroke);stroke-width:1px}.mercat .m-group .m-header{fill:var(--m-group-hdr)}.mercat .m-group .m-label{fill:var(--m-group-text)}.mercat .t-label{font-size:13px;font-weight:500}.mercat .t-group{font-size:12px;font-weight:600}.mercat .t-edge{font-size:11px;font-weight:400}</style>
+  <style data-mercat-style="theme-light">#meea1ad__root{--m-text:#1f1f1f;--m-text-sec:#797979;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-group-fill:#f8f9fa;--m-group-stroke:#747775;--m-group-hdr:#f4f4f4;--m-group-text:#1f1f1f;--m-pill-bg:#fbfbfb;--m-pill-border:#d7d7d7}</style>
+  <style data-mercat-style="theme-dark">#meea1ad__root.dark{--m-text:#e3e3e3;--m-text-sec:#959595;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-group-fill:#2d2e30;--m-group-stroke:#8e918f;--m-group-hdr:#292929;--m-group-text:#e3e3e3;--m-pill-bg:#232323;--m-pill-border:#424242}</style>
+  <style data-mercat-style="type">#meea1ad__root .m-node .flowchart-divider,#meea1ad__root .m-group .flowchart-divider{fill:none;stroke:var(--m-node-stroke);stroke-width:1px}#meea1ad__root .m-group&gt;.m-shape{stroke:none}#meea1ad__root .m-group&gt;.m-header{fill:var(--m-group-hdr);stroke:none}#meea1ad__root .m-label.flowchart-subgraph-title{fill:var(--m-text-sec);font-size:12px;font-weight:600}</style>
+  <g class="mercat mercat-flowchart" transform="translate(9, -35)">
+    <defs>
+      <marker id="meea1ad__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g class="m-node m-group" id="meea1ad__group__Hardware" data-role="container">
+      <rect x="50" y="50" width="1078.44" height="343.6" rx="6" ry="6" class="m-shape"/>
+      <path d="M 50 56 Q 50 50, 56 50 L 1122.44 50 Q 1128.44 50, 1128.44 56 L 1128.44 78 L 50 78 Z" class="m-header"/>
+      <line x1="50" y1="78" x2="1128.44" y2="78" class="flowchart-divider"/>
+      <rect x="50" y="50" width="1078.44" height="343.6" rx="6" ry="6" class="m-frame"/>
+      <text x="62" y="64" class="m-label flowchart-subgraph-title t-group" text-anchor="start">Аппаратный уровень (NUCLEO-L496ZG-P MB1312A)</text>
+    </g>
+    <g class="m-node m-group" id="meea1ad__group__DMA" data-role="container">
+      <rect x="1208.44" y="50" width="500.96" height="343.6" rx="6" ry="6" class="m-shape"/>
+      <path d="M 1208.44 56 Q 1208.44 50, 1214.44 50 L 1703.4 50 Q 1709.4 50, 1709.4 56 L 1709.4 78 L 1208.44 78 Z" class="m-header"/>
+      <line x1="1208.44" y1="78" x2="1709.4" y2="78" class="flowchart-divider"/>
+      <rect x="1208.44" y="50" width="500.96" height="343.6" rx="6" ry="6" class="m-frame"/>
+      <text x="1220.44" y="64" class="m-label flowchart-subgraph-title t-group" text-anchor="start">Прямой доступ к памяти (DMA)</text>
+    </g>
+    <g class="m-node m-group" id="meea1ad__group__RTOS" data-role="container">
+      <rect x="1789.4" y="50" width="452.25" height="782.36" rx="6" ry="6" class="m-shape"/>
+      <path d="M 1789.4 56 Q 1789.4 50, 1795.4 50 L 2235.65 50 Q 2241.65 50, 2241.65 56 L 2241.65 78 L 1789.4 78 Z" class="m-header"/>
+      <line x1="1789.4" y1="78" x2="2241.65" y2="78" class="flowchart-divider"/>
+      <rect x="1789.4" y="50" width="452.25" height="782.36" rx="6" ry="6" class="m-frame"/>
+      <text x="1801.4" y="64" class="m-label flowchart-subgraph-title t-group" text-anchor="start">Задачи FreeRTOS (CMSIS-RTOS v2)</text>
+    </g>
+    <g class="m-node m-edge" id="meea1ad__edge__MIC__DMA_5fADC__0" data-role="connector">
+      <path d="M 394.43 151.8 L 394.43 213.8 Q 394.43 219.8, 400.43 219.8 L 1576.85 219.8 Q 1582.85 219.8, 1582.85 225.8 L 1582.85 318.45" class="m-path" marker-end="url(#meea1ad__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="meea1ad__edge__DMA_5fADC__T_5fAUDIO__0" data-role="connector">
+      <path d="M 1614.37 373.6 L 1614.37 453.6 Q 1614.37 459.6, 1620.37 459.6 L 2111.14 459.6 Q 2117.14 459.6, 2117.14 465.6 L 2117.14 512.25" class="m-path" marker-end="url(#meea1ad__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="meea1ad__edge__T_5fAUDIO__DMA_5fSAI__0" data-role="connector">
+      <path d="M 2221.65 540.5 L 2310.65 540.5 Q 2316.65 540.5, 2316.65 534.5 L 2316.65 395.6 Q 2316.65 389.6, 2310.65 389.6 L 1458.31 389.6 Q 1452.31 389.6, 1452.31 383.6 L 1452.31 361.67 Q 1452.31 355.67, 1446.31 355.67 L 1437.66 355.67" class="m-path" marker-end="url(#meea1ad__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="meea1ad__edge__DMA_5fSAI__DAC__0" data-role="connector">
+      <path d="M 1436.31 337.73 L 1436.31 405.6 Q 1436.31 411.6, 1442.31 411.6 L 2279.65 411.6 Q 2285.65 411.6, 2285.65 405.6 L 2285.65 173.8 Q 2285.65 167.8, 2279.65 167.8 L 284.76 167.8 Q 278.76 167.8, 278.76 161.8 L 278.76 130.9 Q 278.76 124.9, 272.76 124.9 L 264.11 124.9" class="m-path" marker-end="url(#meea1ad__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="meea1ad__edge__T_5fAUDIO__SEM__0" data-role="connector">
+      <path d="M 2117.14 567.4 L 2117.14 699.75" class="m-path" marker-end="url(#meea1ad__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="meea1ad__edge__SEM__USB__0" data-role="connector">
+      <path d="M 2218.66 749.88 L 2310.65 749.88 Q 2316.65 749.88, 2316.65 743.88 L 2316.65 395.6 Q 2316.65 389.6, 2310.65 389.6 L 705.2 389.6 Q 699.2 389.6, 699.2 383.6 L 699.2 352.7 Q 699.2 346.7, 693.2 346.7 L 684.55 346.7" class="m-path" marker-end="url(#meea1ad__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="meea1ad__edge__RTC__T_5fAUDIO__0" data-role="connector">
+      <path d="M 1059.32 151.8 L 1059.32 376.7 Q 1059.32 382.7, 1065.32 382.7 L 2006.62 382.7 Q 2012.62 382.7, 2012.62 388.7 L 2012.62 539.15" class="m-path" marker-end="url(#meea1ad__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="meea1ad__edge__T_5fWDG__USB__0" data-role="connector">
+      <path d="M 2015.52 151.8 L 2015.52 245.8 Q 2015.52 251.8, 2009.52 251.8 L 595.22 251.8 Q 589.22 251.8, 589.22 257.8 L 589.22 318.45" class="m-path" marker-end="url(#meea1ad__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="meea1ad__edge__BTN__T_5fKEY__0" data-role="connector">
+      <path d="M 614.9 151.8 L 614.9 197.8 Q 614.9 203.8, 620.9 203.8 L 2009.52 203.8 Q 2015.52 203.8, 2015.52 209.8 L 2015.52 318.45" class="m-path" marker-end="url(#meea1ad__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="meea1ad__edge__T_5fKEY__Q_5fBTN__0" data-role="connector">
+      <path d="M 2015.52 373.6 L 2015.52 457.82 Q 2015.52 463.82, 2009.52 463.82 L 1897.01 463.82 Q 1891.01 463.82, 1891.01 469.82 L 1891.01 520.7" class="m-path" marker-end="url(#meea1ad__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="meea1ad__edge__Q_5fBTN__T_5fDISP__0" data-role="connector">
+      <path d="M 1933.04 558.16 L 1933.04 721.63" class="m-path" marker-end="url(#meea1ad__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="meea1ad__edge__DMA_5fADC__T_5fDISP__0" data-role="connector">
+      <path d="M 1551.34 373.6 L 1551.34 734.91 Q 1551.34 740.91, 1557.34 740.91 L 1811.03 740.91" class="m-path" marker-end="url(#meea1ad__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="meea1ad__edge__RTC__T_5fDISP__0" data-role="connector">
+      <path d="M 1022.21 151.8 L 1022.21 275.25 Q 1022.21 281.25, 1016.21 281.25 L 606.41 281.25 Q 600.41 281.25, 600.41 287.25 L 600.41 421.6 Q 600.41 427.6, 606.41 427.6 L 2280.65 427.6 Q 2286.65 427.6, 2286.65 433.6 L 2286.65 570.5 Q 2286.65 576.5, 2280.65 576.5 L 2059.7 576.5 Q 2053.7 576.5, 2053.7 582.5 L 2053.7 748.53" class="m-path" marker-end="url(#meea1ad__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="meea1ad__edge__T_5fDISP__LCD__0" data-role="connector">
+      <path d="M 1812.38 758.85 L 12 758.85 Q 6 758.85, 6 752.85 L 6 173.8 Q 6 167.8, 12 167.8 L 721.71 167.8 Q 727.71 167.8, 727.71 161.8 L 727.71 130.9 Q 727.71 124.9, 733.71 124.9 L 742.36 124.9" class="m-path" marker-end="url(#meea1ad__mk-arrow)"/>
+    </g>
+    <g class="m-node m-node--rect" id="meea1ad__node__DAC" data-role="vertex">
+      <rect x="70" y="98" width="192.76" height="53.8" class="m-shape"/>
+      <text x="166.38" y="124.9" class="m-label t-label" text-anchor="middle"><tspan x="166.38" dy="-8.45px">ЦАП UDA1334A (HW-936)</tspan><tspan x="166.38" dy="16.9px">SAI1 (PE4, PE5, PE6, PB8)</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="meea1ad__node__MIC" data-role="vertex">
+      <rect x="302.76" y="98" width="183.34" height="53.8" class="m-shape"/>
+      <text x="394.43" y="124.9" class="m-label t-label" text-anchor="middle"><tspan x="394.43" dy="-8.45px">Аналоговый микрофон</tspan><tspan x="394.43" dy="16.9px">+ Предусилитель (PA0)</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="meea1ad__node__BTN" data-role="vertex">
+      <rect x="526.1" y="98" width="177.61" height="53.8" class="m-shape"/>
+      <text x="614.9" y="124.9" class="m-label t-label" text-anchor="middle"><tspan x="614.9" dy="-8.45px">Кнопки управления</tspan><tspan x="614.9" dy="16.9px">PE0..PE3 + PC13 (EXTI)</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="meea1ad__node__LCD" data-role="vertex">
+      <rect x="743.71" y="98" width="189.38" height="53.8" class="m-shape"/>
+      <text x="838.4" y="124.9" class="m-label t-label" text-anchor="middle"><tspan x="838.4" dy="-8.45px">Дисплей ILI9486</tspan><tspan x="838.4" dy="16.9px">480x320 (8-bit PD0..PD7)</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="meea1ad__node__RTC" data-role="vertex">
+      <rect x="973.09" y="98" width="135.35" height="53.8" class="m-shape"/>
+      <text x="1040.77" y="124.9" class="m-label t-label" text-anchor="middle"><tspan x="1040.77" dy="-8.45px">Часы RTC</tspan><tspan x="1040.77" dy="16.9px">(LSE 32.768 кГц)</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="meea1ad__node__T_5fWDG" data-role="vertex">
+      <rect x="1899.38" y="98" width="232.28" height="53.8" class="m-shape"/>
+      <text x="2015.52" y="124.9" class="m-label t-label" text-anchor="middle"><tspan x="2015.52" dy="-8.45px">StartDefaultTask (AboveNormal)</tspan><tspan x="2015.52" dy="16.9px">USB Power Watchdog (7.5s)</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="meea1ad__node__DMA_5fSAI" data-role="vertex">
+      <rect x="1228.44" y="319.8" width="207.87" height="53.8" class="m-shape"/>
+      <text x="1332.38" y="346.7" class="m-label t-label" text-anchor="middle"><tspan x="1332.38" dy="-8.45px">DMA2 Ch1 (I2S Philips)</tspan><tspan x="1332.38" dy="16.9px">sai_dma_buffer (2048 x 16b)</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="meea1ad__node__DMA_5fADC" data-role="vertex">
+      <rect x="1476.31" y="319.8" width="213.09" height="53.8" class="m-shape"/>
+      <text x="1582.85" y="346.7" class="m-label t-label" text-anchor="middle"><tspan x="1582.85" dy="-8.45px">DMA1 Ch1 (TIM2 16 кГц)</tspan><tspan x="1582.85" dy="16.9px">adc_dma_buffer (1024 x 16b)</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="meea1ad__node__T_5fKEY" data-role="vertex">
+      <rect x="1920.84" y="319.8" width="189.37" height="53.8" class="m-shape"/>
+      <text x="2015.52" y="346.7" class="m-label t-label" text-anchor="middle"><tspan x="2015.52" dy="-8.45px">StartButtonTask (Normal)</tspan><tspan x="2015.52" dy="16.9px">Debounce PE0..PE3</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="meea1ad__node__USB" data-role="vertex">
+      <rect x="495.25" y="319.8" width="187.95" height="53.8" class="m-shape"/>
+      <text x="589.22" y="346.7" class="m-label t-label" text-anchor="middle"><tspan x="589.22" dy="-8.45px">USB OTG FS (CN13)</tspan><tspan x="589.22" dy="16.9px">Ключ питания PG6 (LD8)</tspan></text>
+    </g>
+    <g class="m-node m-node--cylinder" id="meea1ad__node__Q_5fBTN" data-role="vertex">
+      <path d="M 1809.4 527.58 L 1809.4 553.42 A 81.61 5.54 0 0 0 1972.62 553.42 L 1972.62 527.58 Z" class="m-shape"/>
+      <ellipse cx="1891.01" cy="527.58" rx="81.61" ry="5.54" class="m-shape"/>
+      <text x="1891.01" y="546.04" class="m-label t-label" text-anchor="middle">hButtonQueueHandle</text>
+    </g>
+    <g class="m-node m-node--rect" id="meea1ad__node__T_5fAUDIO" data-role="vertex">
+      <rect x="2012.62" y="513.6" width="209.02" height="53.8" class="m-shape"/>
+      <text x="2117.14" y="540.5" class="m-label t-label" text-anchor="middle"><tspan x="2117.14" dy="-8.45px">StartAudioTask (Normal)</tspan><tspan x="2117.14" dy="16.9px">HPF + Ping-Pong + WAV Rec</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="meea1ad__node__T_5fDISP" data-role="vertex">
+      <rect x="1812.38" y="722.98" width="241.31" height="53.8" class="m-shape"/>
+      <text x="1933.04" y="749.88" class="m-label t-label" text-anchor="middle"><tspan x="1933.04" dy="-8.45px">StartGraphicsTask (BelowNormal)</tspan><tspan x="1933.04" dy="16.9px">UI + Goertzel 7-Band FFT</tspan></text>
+    </g>
+    <g class="m-node m-node--circle" id="meea1ad__node__SEM" data-role="vertex">
+      <circle cx="2156.18" cy="749.88" r="62.48" class="m-shape"/>
+      <text x="2156.18" y="749.88" class="m-label t-label" text-anchor="middle"><tspan x="2156.18" dy="-8.45px">hAudioDmaSem</tspan><tspan x="2156.18" dy="16.9px">(Binary Sem)</tspan></text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="1550.36" y="258.65" width="64.99" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="1582.85" y="269.8" class="m-label t-edge" text-anchor="middle">ADC1_IN5</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="1804.99" y="448.45" width="82.03" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="1846" y="459.6" class="m-label t-edge" text-anchor="middle">Half/Cplt IRQ</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="2121.14" y="364.3" width="80.02" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="2161.15" y="375.45" class="m-label t-edge" text-anchor="middle">16-bit Stereo</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="2252.92" y="278.55" width="65.45" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="2285.65" y="289.7" class="m-label t-edge" text-anchor="middle">I2S Philips</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="2072.44" y="623.1" width="89.38" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="2117.14" y="634.25" class="m-label t-edge" text-anchor="middle">2048 B Chunks</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="689.2" y="357" width="81.85" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="730.12" y="368.15" class="m-label t-edge" text-anchor="middle">FatFS f_write</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="1965.06" y="467.82" width="95.13" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="2012.62" y="478.97" class="m-label t-edge" text-anchor="middle">AUDhhmm.WAV</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="1256.53" y="240.65" width="91.68" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="1302.37" y="251.8" class="m-label t-edge" text-anchor="middle">PG6 Power Cut</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="1911.54" y="462.6" width="33.86" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="1928.47" y="473.75" class="m-label t-edge" text-anchor="middle">Msg</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="1642.94" y="729.76" width="77.85" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="1681.86" y="740.91" class="m-label t-edge" text-anchor="middle">512 Samples</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="2019.74" y="652.04" width="67.92" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="2053.7" y="663.19" class="m-label t-edge" text-anchor="middle">HH:MM:SS</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="879.89" y="747.7" width="58.6" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="909.19" y="758.85" class="m-label t-edge" text-anchor="middle">8-bit Bus</text>
+    </g>
+  </g>
+</svg>
